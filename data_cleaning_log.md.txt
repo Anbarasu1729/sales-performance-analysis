@@ -1,0 +1,30 @@
+# Data Cleaning Log - Sales Performance Dashboard
+
+**Dataset:** Sample Superstore (Kaggle)
+**Tool:** Excel Power Query
+**Rows before cleaning:** 9,994
+**Rows after cleaning:** 9,994
+
+## Cleaning Steps
+
+| # | Issue | Column(s) | Action | Rows affected |
+|---|---|---|---|---|
+| 1 | Dates stored as text | Order Date, Ship Date | Converted to Date type using Locale: English (United States) | All rows |
+| 2 | Duplicate rows | All columns | Removed duplicates (checked on all columns) | 0 (none found) |
+| 3 | Missing values | All columns | Checked with Column Quality (entire data set): no errors or empty values | 0 (none found) |
+| 4 | Inconsistent text | Region, Category, Sub-Category, Segment | Applied Trim and Capitalize Each Word | Formatting only |
+| 5 | Wrong data types | Sales, Profit, Discount, Quantity | Set Decimal / Whole Number types | All rows |
+| 6 | Negative or zero values | Quantity, Sales | Checked: none found. Negative Profit kept (loss-making orders) | 0 |
+| 7 | Helper columns added | Order Date | Added Year, Month Number, Month Name, Quarter | All rows |
+
+## Final Result
+
+- Duplicates removed: 0
+- Missing values fixed: 0
+- Final dataset loaded into the Excel Data Model (table name: raw_sales_data csv])
+
+## Problems Faced and Solutions
+
+- **Order Date and Ship Date showed errors or stayed as text.** The file uses MM/DD/YYYY but my Excel uses DD/MM/YYYY (India). Fixed using Change Type > Using Locale > English (United States).
+- **Top 10 filter did not appear in the PivotTable.** using value filter changed to top 10 in row lables
+- **Power Query showed "999+ rows".** It only profiles the top 1000 rows by default. Switched to "Column profiling based on entire data set" and verified counts with List.NonNullCount.

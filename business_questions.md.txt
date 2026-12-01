@@ -1,0 +1,8 @@
+What are the total revenue, total orders, and total profit?
+Which months have the highest and lowest sales, and is there any seasonal sales pattern?
+Has the business achieved year-over-year (YoY) sales growth?
+What are the top 10 best-selling products based on sales?
+Which product category generates the highest revenue, and which category generates the highest profit?
+Which region generates the highest revenue, and which region has the lowest profit?
+Are there any high-sales but loss-making products or categories?
+What is the overall profit margin (%), and which customer segment has the lowest profit margin?

@@ -1,0 +1,30 @@
+# Insights Report - Sales Performance Dashboard
+
+## Key Findings
+
+1. **WEST region generates the highest revenue.**
+   WEST earned 725457.82 (31.58% of total revenue), while SOUTH earned the least at 391721.91.
+   
+
+2. **Technology is the top revenue category.**
+   Technology brought in 836,154 (36.4% of total revenue) with a profit margin of 17%.
+   *Recommendation:* Increase marketing and stock for Technology products.
+
+3. **Furniture has high sales but low profit margin.**
+   Furniture revenue is 741,999.80 (32.3% of total revenue), but its profit margin is only 2%.
+   Technology and Office Supplies both earn about 17%, so Furniture is roughly 8 times less profitable per rupee of sales.
+   *Recommendation:* Review discounts and pricing on Furniture, and check which sub-categories (Tables, Bookcases) are loss-making.
+
+4. **Sales peak in NOVEMBER and dip in FEBRUARY.**
+   *Recommendation:* [e.g., Plan inventory and promotions before the peak season.]
+
+5. **Revenue grew 51.4% from 2014 to 2017, with 2017 as the best year.**
+   Revenue was 484,248 in 2014, dipped slightly to 470,533 in 2015 (-2.8%), then rose to 609,206 in 2016 (+29.5%) and 733,215 in 2017 (+20.4%).
+   *Recommendation:* Continue the strategies that drove 2016-2017 growth, and investigate what caused the 2015 dip.
+
+6. **Top product is Canon imageCLASS 2200 Advanced Copier.**
+   *Recommendation:* [e.g., Keep it in stock, bundle it with related products.]
+
+## Summary
+Revenue grew 51.4% from 2014 to 2017 (484,248 to 733,215), led by Technology (36.4% of total revenue) and the West region (31.6%), which shows strong overall sales growth.
+The most important action is to review profit margins by category, especially Furniture, so that revenue growth turns into profit growth as well.The most important action is to improve Furniture's profit margin (only 2% versus about 17% for other categories) so that revenue growth also turns into profit growth.

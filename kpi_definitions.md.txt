@@ -1,0 +1,20 @@
+# KPI Definitions - Sales Performance Dashboard
+
+All KPIs are DAX measures created in Power Pivot on the table `raw_sales_data csv`.
+They respond to the Year, Region and Category slicers.
+
+| KPI | Meaning | Formula (DAX) | Value (all data) |
+|---|---|---|---|
+| Total Revenue | Total sales amount from all orders | `SUM([Sales])` | 2,297,200.86 |
+| Total Orders | Number of unique orders. One order can have many rows, so unique Order IDs are counted | `DISTINCTCOUNT([Order ID])` | 5,009 |
+| Avg Order Value | Average revenue earned per order | `DIVIDE([Total Revenue],[Total Orders])` | 458.61 |
+| Total Profit | Total profit after costs. Negative values are loss-making orders | `SUM([Profit])` | 286,397.02 |
+| Profit Margin % | Share of revenue that is kept as profit | `DIVIDE([Total Profit],[Total Revenue])` | 12.5% |
+
+## Notes
+
+- **Why DISTINCTCOUNT and not COUNT:** one Order ID appears on several rows (one per product), so COUNT would overcount orders.
+- **Why DIVIDE and not "/":** DIVIDE returns blank instead of an error when the denominator is zero (for example when a slicer selection has no data).
+- **Revenue vs Profit:** Revenue is the money coming in. Profit is what is left after costs. Profit Margin % = Profit / Revenue.
+- **Example:** Furniture has revenue of 741,999.80 but a profit margin of only 2%, while Technology and Office Supplies earn about 17%.
+| TC_SALES_09 | Avg Order Value = Total Revenue / Total Orders | Values match | 2,297,200.86 / 5,009 = 458.61, KPI card = 458.61 | Pass |
